@@ -1,0 +1,35 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 400px;
+}
+h1 { text-align: center; color: #bb86fc; }
+.note-input { display: flex; gap: 10px; margin-bottom: 20px; }
+input {
+    flex: 1; padding: 10px; border-radius: 6px;
+    border: 1px solid #333; background: #2d2d2d; color: white;
+}
+button {
+    padding: 10px 15px; border: none; border-radius: 6px;
+    background-color: #03dac6; color: black; font-weight: bold; cursor: pointer;
+}
+ul { list-style: none; padding: 0; }
+li {
+    background: #2d2d2d; padding: 12px; margin-bottom: 10px;
+    border-radius: 6px; display: flex; justify-content: space-between;
+    align-items: center; border-left: 5px solid #bb86fc;
+}
+.delete-btn { background: #cf6679; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; }
